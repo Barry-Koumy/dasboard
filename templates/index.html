@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Barry Koumy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        
+        <aside class="menu">
+            <div class="menu-brand">
+                <i class="fa-solid fa-table-columns"></i> Dashboard
+            </div>
+            
+            <nav class="menu-links">
+                <a href="#" class="active"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#"><i class="fa-solid fa-user"></i> Profile</a>
+                <a href="#"><i class="fa-solid fa-envelope"></i> Messages</a>
+                <a href="#"><i class="fa-solid fa-clock-rotate-left"></i> History</a>
+                <a href="#"><i class="fa-solid fa-list-check"></i> Tasks</a>
+                <a href="#"><i class="fa-solid fa-users"></i> Communities</a>
+            </nav>
+            
+            <nav class="menu-footer">
+                <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+                <a href="#"><i class="fa-solid fa-headset"></i> Support</a>
+                <a href="#"><i class="fa-solid fa-shield-halved"></i> Privacy</a>
+            </nav>
+        </aside>
+
+        <div class="paper">
+            
+            <header class="header">
+                <div class="search-bar-row">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder=" ">
+                    </div>
+                    <div class="user-status">
+                        <i class="fa-solid fa-bell notification-icon"></i>
+                        <div class="mini-avatar"></div>
+                        <span class="profile-name">Barry Koumy</span>
+                    </div>
+                </div>
+                
+                <div class="header-b">
+                    <div class="left">
+                        <div class="welcome-avatar"></div>
+                        <div class="welcome-text">
+                            <span class="greeting">Hi there,</span>
+                            <span class="user-handle">Barry Koumy (@barry)</span>
+                        </div>
+                    </div>
+                    <div class="buttons">
+                        <button class="btn">New</button>
+                        <button class="btn">Upload</button>
+                        <button class="btn">Share</button>
+                    </div>
+                </div>
+            </header>
+
+            <div class="contain">
+                <main class="dashboard-container">
+                    
+                    <section class="projects-section">
+                        <h2 class="section-title">Your Projects</h2>
+                        <div class="projects-grid">
+                            
+                            <div class="project-card">
+                                <h3 class="card-title">Super Cool Project</h3>
+                                <p class="card-text">Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat, id facilisis felis accumsan nec.</p>
+                                <div class="card-actions">
+                                    <button><i class="fa-regular fa-star"></i></button>
+                                    <button><i class="fa-regular fa-eye"></i></button>
+                                    <button><i class="fa-solid fa-code-fork"></i></button>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <h3 class="card-title">Less Cool Project</h3>
+                                <p class="card-text">Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque sed dolor tincidunt,知 shattered sapien et, facilisis dolor. Duis sem purus, dignissim ut sapien in, varius pellentesque lacus.</p>
+                                <div class="card-actions">
+                                    <button><i class="fa-regular fa-star"></i></button>
+                                    <button><i class="fa-regular fa-eye"></i></button>
+                                    <button><i class="fa-solid fa-code-fork"></i></button>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <h3 class="card-title">Impossible App</h3>
+                                <p class="card-text">In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a placerat velit sagittis id.</p>
+                                <div class="card-actions">
+                                    <button><i class="fa-regular fa-star"></i></button>
+                                    <button><i class="fa-regular fa-eye"></i></button>
+                                    <button><i class="fa-solid fa-code-fork"></i></button>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <h3 class="card-title">Easy Peasy App</h3>
+                                <p class="card-text">Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim urna eget accumsan aliquam. Curabitur dignissim nisi in tortor commodo, ac bibendum magna tincidunt.</p>
+                                <div class="card-actions">
+                                    <button><i class="fa-regular fa-star"></i></button>
+                                    <button><i class="fa-regular fa-eye"></i></button>
+                                    <button><i class="fa-solid fa-code-fork"></i></button>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <h3 class="card-title">Ad Blocker</h3>
+                                <p class="card-text">Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus vel, pharetra hendrerit felis. Aliquam sed malesuada eros.</p>
+                                <div class="card-actions">
+                                    <button><i class="fa-regular fa-star"></i></button>
+                                    <button><i class="fa-regular fa-eye"></i></button>
+                                    <button><i class="fa-solid fa-code-fork"></i></button>
+                                </div>
+                            </div>
+
+                            <div class="project-card">
+                                <h3 class="card-title">Money Maker</h3>
+                                <p class="card-text">Praesent convallis, libero quis congue elementum, nunc ante faucibus sapien, ac scelerisque tortor purus sit amet ex. Pellentesque mollis sem vel aliquam.</p>
+                                <div class="card-actions">
+                                    <button><i class="fa-regular fa-star"></i></button>
+                                    <button><i class="fa-regular fa-eye"></i></button>
+                                    <button><i class="fa-solid fa-code-fork"></i></button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </section>
+
+                    <aside class="sidebar-section">
+                        
+                        <div class="aside-block">
+                            <h2 class="section-title">Announcements</h2>
+                            <div class="white-panel announcements-panel">
+                                <div class="announcement-item">
+                                    <h4>Site Maintenance</h4>
+                                    <p>Vestibulum condimentum tellus lacus, in accumsan elit maximus ac. Donec hendrerit sodales congue...</p>
+                                </div>
+                                <div class="announcement-item">
+                                    <h4>Community Share Day</h4>
+                                    <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero. Aliquam dictum accumsan porttitor...</p>
+                                </div>
+                                <div class="announcement-item">
+                                    <h4>Updated Privacy Policy</h4>
+                                    <p>Phasellus efficitur nisi eget elit consectetur, eget condimentum ante auctor. Cras fringilla sagittis sem in mattis...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="aside-block">
+                            <h2 class="section-title">Trending</h2>
+                            <div class="white-panel trending-panel">
+                                
+                                <div class="trending-item">
+                                    <div class="avatar" style="background-color: #e0f2fe;"><i class="fa-solid fa-dog" style="color: #ef4444;"></i></div>
+                                    <div class="trending-info">
+                                        <span class="username">@tegan</span>
+                                        <span class="subtext">World Peace Builder</span>
+                                    </div>
+                                </div>
+
+                                <div class="trending-item">
+                                    <div class="avatar" style="background-color: #fef08a;"><i class="fa-solid fa-cat" style="color: #eab308;"></i></div>
+                                    <div class="trending-info">
+                                        <span class="username">@morgan</span>
+                                        <span class="subtext">Super Cool Project</span>
+                                    </div>
+                                </div>
+
+                                <div class="trending-item">
+                                    <div class="avatar" style="background-color: #e2e8f0;"><i class="fa-solid fa-mask" style="color: #64748b;"></i></div>
+                                    <div class="trending-info">
+                                        <span class="username">@kendall</span>
+                                        <span class="subtext">Life Changing App</span>
+                                    </div>
+                                </div>
+
+                                <div class="trending-item">
+                                    <div class="avatar" style="background-color: #fce7f3;"><i class="fa-solid fa-user-ninja" style="color: #0d9488;"></i></div>
+                                    <div class="trending-info">
+                                        <span class="username">@alex</span>
+                                        <span class="subtext">No Traffic Maker</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </aside>
+
+                </main>
+            </div>
+            
+        </div>
+    </div>
+
+</body>
+</html>
